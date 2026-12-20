@@ -1,0 +1,2 @@
+base_rows,base_columns,base_fraud_labels,train_window_population,train_sample,validation_rows,test_rows,xgboost_features,split
+1000000,32,11029,675666,180000,119323,205011,62,train month 0-4; validation month 5; test months 6-7

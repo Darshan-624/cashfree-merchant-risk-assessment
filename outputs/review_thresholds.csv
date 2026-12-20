@@ -1,0 +1,4 @@
+model,validation_period,validation_top5_score_cutoff,note
+logistic,month 5,0.03103313097605425,Reference only; test comparison selects exact top 5% by rank
+random_forest,month 5,0.0384087854989545,Reference only; test comparison selects exact top 5% by rank
+xgboost,month 5,0.030799666419625282,Reference only; test comparison selects exact top 5% by rank

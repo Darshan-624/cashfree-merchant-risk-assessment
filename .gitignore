@@ -1,0 +1,46 @@
+
+# Maven build files
+target/
+
+# Compiled Java files
+bin/
+*.class
+
+# Eclipse / Spring Tool Suite
+.settings/
+.classpath
+.project
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+
+# Large datasets
+Bank_Fraud/*.csv
+
+# Generated files
+target/
+bin/
+*.class
+
+# STS / Eclipse
+.settings/
+.classpath
+.project
+
+# Temporary cache
+outputs/pdf-font-cache/
